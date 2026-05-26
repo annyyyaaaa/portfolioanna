@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 * {
     margin: 0;
     padding: 0;
@@ -220,4 +221,228 @@ h1 {
     margin-inline-end: 0px;
     font-weight: bold;
     unicode-bidi: isolate;
+=======
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-image: url(img/bagroundcont.jpg); 
+    background-size: cover; 
+    background-position: top;
+   
+}
+
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+.logo {
+    background: #5c0005;
+    color: white;
+    padding: 10px;
+    font-weight: bold;
+}
+
+.nav {
+    display: flex;
+    gap: 20px;
+}
+
+.nav a {
+    text-decoration: none;
+    padding: 10px 20px;
+    background: #5c0005;
+    color: white;
+}
+
+.nav .active {
+color: rgb (242 242 242 100);
+background-color: (27, 9, 5, 100);
+font-family: "ua-BRAND";
+src: url(fonts/ua-BRAND-bold.otf);
+font-size: 18px;
+
+}
+
+/* MAIN */
+.main {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px;
+    gap: 40px;
+}
+
+/* FORM */
+.contact-form {
+    width: 100%;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form label {
+    margin: 10px 0 5px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    background: #5c0005;
+    border: none;
+    padding: 10px;
+    color: white;
+    width: 100%;
+    resize: none;
+}
+
+.contact-form textarea {
+    height: 120px;
+}
+
+.contact-form button {
+    margin-top: 20px;
+    width: 150px;
+    padding: 10px;
+    background: #5c0005;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+@font-face {
+    font-family: "ua-BRAND";
+    src: url("fonts/ua-BRAND-bold.otf");
+}
+
+.style1 {
+    color: rgb(242, 242, 242);
+    font-family: "ua-BRAND";
+    font-size: 18px;
+}
+
+.btn {
+    padding: 12px 30px;
+    border: none;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+/* анимированная заливка */
+.btn::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 100%;
+    background: #7a0000;
+    left: 0;
+    top: 0;
+    z-index: -1;
+    transition: 0.4s;
+}
+
+/* hover */
+.btn:hover::after {
+    width: 100%;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px #7a0000;
+}
+
+.style2 {
+color: rgb(27, 9, 5, 100);
+font-family: "ua-BRAND";
+src: url(fonts/ua-BRAND-regular.otf);
+font-size: 18px;
+text-align: right;
+}
+
+
+.style3 {
+color: rgb(76, 5, 13, 100);
+font-family: "ua-BRAND";
+src: url(fonts/ua-BRAND-regular.otf);
+font-size: 18px;
+}
+
+.style4 {
+color: rgb(242 242 242 100);
+font-family: "ua-BRAND";
+src: url(fonts/ua-BRAND-black.otf);
+font-size: 18px;
+
+
+}
+
+.style5 {
+color: rgb(27, 9, 5, 100);
+font-family: "UnlimitedPie";
+font-size: 72px;
+text-align: right;
+margin-bottom: 20px;
+
+}
+
+
+
+
+.style6 {
+text-decoration: none;
+color: rgb(98, 25, 25);
+font-family: "ua-BRAND";
+src: url(fonts/ua-BRAND-regular.otf);
+font-size: 18px;
+background-color: rgb(147, 177, 199);
+padding: 5px;
+}
+
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+
+.contact-info p {
+    max-width: 400px;
+}
+
+/* FOOTER */
+.footer {
+    background: rgb(76, 5, 13, 100);
+    padding: 20px;
+    margin-top: 50px;
+}
+
+.socials {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    color: white;
+}
+
+h1 {
+    display: block;
+    font-size: 2em;
+    margin-block-start: 0.67em;
+    margin-block-end: 0.67em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    font-weight: bold;
+    unicode-bidi: isolate;
+>>>>>>> 4ba770de5787577aca8605984dcdd73f5b193e50
 }
